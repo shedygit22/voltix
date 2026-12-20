@@ -42,7 +42,12 @@ export const metadata: Metadata = {
     images: ["/og.png"],
   },
   robots: { index: true, follow: true },
-  verification: { other: { "p:domain_verify": "c67e25dc82dc68d9fab1a4f870b25f54" } },
+  verification: {
+    other: {
+      "p:domain_verify": "c67e25dc82dc68d9fab1a4f870b25f54",
+      "mitgo-verification": "95e0d239-4244-46e6-94e2-7e59c7025f3d",
+    },
+  },
 };
 
 export const viewport: Viewport = {

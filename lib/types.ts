@@ -112,6 +112,8 @@ export interface Article {
   featured?: boolean;
   relatedProductIds?: string[];
   relatedSlugs?: string[];
+  /** Visible FAQ block; also emitted as FAQPage structured data. */
+  faq?: { question: string; answer: string }[];
   body: Block[];
 }
 

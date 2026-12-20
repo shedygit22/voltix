@@ -4,6 +4,7 @@ import { activeCategories } from "@/lib/categories";
 import { featuredProducts } from "@/lib/products";
 import { latestArticles } from "@/lib/comparisons";
 import { getArticle } from "@/lib/comparisons";
+import { allArticles } from "@/lib/comparisons";
 import { pageMetadata } from "@/lib/seo";
 import { ProductArt } from "@/components/product-art";
 import { ProductGrid } from "@/components/product-card";
@@ -90,8 +91,8 @@ export default function HomePage() {
                 <span>Product categories</span>
               </div>
               <div className="stat">
-                <strong>14</strong>
-                <span>In-depth guides</span>
+                <strong>{allArticles.length}</strong>
+                <span>Guides &amp; comparisons</span>
               </div>
               <div className="stat">
                 <strong>0</strong>

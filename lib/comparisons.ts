@@ -22,6 +22,23 @@ export const comparisons: Article[] = [
     imageAlt: "Two portable power stations of different capacities side by side",
     featured: true,
     relatedSlugs: ["what-does-1000wh-mean", "how-to-choose-a-portable-power-station"],
+    faq: [
+      {
+        question: "Is 1000Wh better than 500Wh?",
+        answer:
+          "Only if you need longer runtime or heavier loads. 500Wh is lighter and cheaper; 1,000Wh runs a fridge longer and accepts more solar.",
+      },
+      {
+        question: "Which one should I buy first?",
+        answer:
+          "For camping and travel, 500Wh; for home backup and basecamp, 1,000Wh. You can add capacity later.",
+      },
+      {
+        question: "How much heavier is a 1000Wh station?",
+        answer:
+          "Roughly double: about 10-13kg versus 5-7kg. That matters if you carry it often.",
+      },
+    ],
     body: [
       {
         type: "p",
@@ -86,6 +103,23 @@ export const comparisons: Article[] = [
     imageAlt: "Portable power station beside an inverter system",
     featured: true,
     relatedSlugs: ["portable-power-station-vs-generator", "calculating-home-backup-power-needs"],
+    faq: [
+      {
+        question: "Is a DIY inverter system cheaper?",
+        answer:
+          "Often at larger sizes, yes, but you pay in effort, tools and safety risk. A certified station wins on simplicity and warranty.",
+      },
+      {
+        question: "Can I expand a power station later?",
+        answer:
+          "Some allow add-on batteries; others do not. An inverter system can be expanded component by component.",
+      },
+      {
+        question: "Which is better for a cabin?",
+        answer:
+          "A larger inverter system, usually, if it stays in one place. For renters and travel, a station.",
+      },
+    ],
     body: [
       {
         type: "p",
@@ -151,6 +185,23 @@ export const comparisons: Article[] = [
     imageAlt: "Foldable and rigid solar panels compared outdoors",
     featured: true,
     relatedSlugs: ["choosing-a-solar-panel-for-your-power-station"],
+    faq: [
+      {
+        question: "Are rigid panels more efficient?",
+        answer:
+          "Cell efficiency is similar, but rigid panels cost less per watt and last longer. Foldable ones win on portability.",
+      },
+      {
+        question: "Can I mount a foldable panel permanently?",
+        answer:
+          "Not recommended; fabric and film wear out in weather. Use rigid panels for permanent mounts.",
+      },
+      {
+        question: "Which is better for camping?",
+        answer:
+          "Foldable, unless you drive to the site and can transport a rigid panel.",
+      },
+    ],
     body: [
       {
         type: "p",
@@ -215,6 +266,23 @@ export const comparisons: Article[] = [
     imageAlt: "Three portable power stations of different sizes lined up on a wooden table in a living room",
     featured: false,
     relatedSlugs: ["how-to-choose-a-portable-power-station", "choosing-a-solar-panel-for-your-power-station"],
+    faq: [
+      {
+        question: "What is the best power station brand?",
+        answer:
+          "There is no universal best. Compare connectors, expansion, app support, warranty and local service for the models you are considering.",
+      },
+      {
+        question: "Does brand matter for solar panels?",
+        answer:
+          "Compatibility matters more: voltage window and connector. Brand ecosystems make pairing easier but can lock you in.",
+      },
+      {
+        question: "Are expensive power stations better?",
+        answer:
+          "Not automatically. Look at the specs, cells, cycle rating and warranty rather than price alone.",
+      },
+    ],
     body: [
       {
         type: "p",

@@ -168,6 +168,22 @@ export function ArticleLayout({ article }: { article: Article }) {
               ))}
             </div>
 
+            {article.faq && article.faq.length > 0 && (
+              <section className="article-faq" aria-labelledby="article-faq-title">
+                <h2 id="article-faq-title" className="related-title">
+                  Frequently asked questions
+                </h2>
+                <div className="faq">
+                  {article.faq.map((item) => (
+                    <details key={item.question} className="faq-item">
+                      <summary>{item.question}</summary>
+                      <p>{item.answer}</p>
+                    </details>
+                  ))}
+                </div>
+              </section>
+            )}
+
             <AdSlot unit={adUnitFor("article-inline")} label="Sponsored content" minHeight={120} />
 
             <div className="article-author-box card">

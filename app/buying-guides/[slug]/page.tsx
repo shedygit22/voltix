@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getGuide, guides } from "@/lib/articles";
-import { articleJsonLd, articleMetadata, breadcrumbJsonLd } from "@/lib/seo";
+import { articleJsonLd, articleMetadata, breadcrumbJsonLd, faqJsonLd } from "@/lib/seo";
 import { ArticleLayout } from "@/components/article-layout";
 import { JsonLd } from "@/components/json-ld";
 
@@ -34,6 +34,7 @@ export default async function GuidePage({ params }: PageProps) {
             { name: "Buying guides", href: "/buying-guides" },
             { name: guide.title, href: `/buying-guides/${guide.slug}` },
           ]),
+          ...(guide.faq ? [faqJsonLd(guide.faq)] : []),
         ]}
       />
       <ArticleLayout article={guide} />

@@ -26,6 +26,23 @@ export const guides: Article[] = [
     featured: true,
     relatedProductIds: ["ecoflow-delta-2-max", "bluetti-ac200l", "bluetti-eb3a"],
     relatedSlugs: ["what-does-1000wh-mean", "portable-power-station-vs-generator"],
+    faq: [
+      {
+        question: "How many watts do I need in a portable power station?",
+        answer:
+          "Add the running watts of everything you will use at once, then add the startup surge of the largest motor load. Most households need 500-1,500W for essentials; 1,500-2,400W covers more appliances.",
+      },
+      {
+        question: "Is a bigger battery always better?",
+        answer:
+          "No. Bigger means heavier, pricier and slower to charge from small panels. Size one step above your calculated watt-hours rather than buying the largest capacity you can afford.",
+      },
+      {
+        question: "What is the best battery chemistry for a power station?",
+        answer:
+          "LiFePO4 is the sensible default: longer cycle life and better thermal stability than typical NMC lithium-ion, at a small weight penalty. Compare the cycle count and warranty, not just the chemistry name.",
+      },
+    ],
     body: [
       {
         type: "p",
@@ -112,6 +129,23 @@ export const guides: Article[] = [
     imageAlt: "Portable power station compared with a traditional generator",
     featured: true,
     relatedSlugs: ["how-to-choose-a-portable-power-station", "calculating-home-backup-power-needs"],
+    faq: [
+      {
+        question: "Can a portable power station replace a generator?",
+        answer:
+          "For short outages and essentials, often yes. For multi-day outages with heavy loads like heating or well pumps, a fuel generator or standby system is more realistic. Many households use both.",
+      },
+      {
+        question: "Is a power station safer than a generator?",
+        answer:
+          "It produces no exhaust, so it can be used indoors with normal electrical care. A fuel generator must never run indoors or near windows because of carbon monoxide.",
+      },
+      {
+        question: "How long can a power station run during an outage?",
+        answer:
+          "It depends on the load. A 1kWh station might run a fridge, router and lights for under a day. Plan solar input or a generator for longer outages.",
+      },
+    ],
     body: [
       {
         type: "p",
@@ -189,6 +223,23 @@ export const guides: Article[] = [
     imageAlt: "Portable power station powering several devices",
     featured: false,
     relatedSlugs: ["how-to-choose-a-portable-power-station", "can-a-portable-power-station-run-a-refrigerator"],
+    faq: [
+      {
+        question: "How long will a 1000Wh power station last?",
+        answer:
+          "Roughly 10 hours at 100W, 1 hour at 1,000W, or 5-6 hours of fridge compressor running. Inverter losses mean you should plan on about 80% of the rated capacity for AC devices.",
+      },
+      {
+        question: "Is 1000Wh enough for a house?",
+        answer:
+          "For a few essentials during a short outage, often yes. For whole-home backup, no: heating, cooling or cooking can use that in an hour.",
+      },
+      {
+        question: "What is the difference between Wh and mAh?",
+        answer:
+          "Wh measures energy; mAh measures charge at a given voltage. Wh is more honest for comparison, especially across power banks and power stations.",
+      },
+    ],
     body: [
       {
         type: "p",
@@ -255,6 +306,23 @@ export const guides: Article[] = [
     imageAlt: "Portable power station set up in a living room",
     featured: false,
     relatedSlugs: ["calculating-home-backup-power-needs", "portable-power-station-vs-generator"],
+    faq: [
+      {
+        question: "How many watts does a house use?",
+        answer:
+          "A typical home idles under 500W and peaks at several thousand. Essentials during an outage usually run at 500-1,500W; whole-home backup can exceed 10,000W.",
+      },
+      {
+        question: "Can a portable power station power my whole house?",
+        answer:
+          "Generally no. It can power selected circuits through a transfer switch. Whole-home needs a standby generator or an installed battery system.",
+      },
+      {
+        question: "How do I measure what my home uses?",
+        answer:
+          "Use a plug-in energy meter per appliance, or a clamp meter on the mains. Record your essentials for a week before sizing anything.",
+      },
+    ],
     body: [
       {
         type: "p",
@@ -325,6 +393,23 @@ export const guides: Article[] = [
     imageAlt: "Portable power station running a refrigerator",
     featured: false,
     relatedSlugs: ["what-does-1000wh-mean", "calculating-home-backup-power-needs"],
+    faq: [
+      {
+        question: "How many watts does a refrigerator need to start?",
+        answer:
+          "A typical fridge runs at 100-250W but can surge to two or three times that at compressor startup. Check the station's surge rating, not just its continuous watts.",
+      },
+      {
+        question: "How long can a 1000Wh station run a fridge?",
+        answer:
+          "Usually 12-20 hours in mild weather, depending on duty cycle and station efficiency. A 2kWh unit roughly doubles that.",
+      },
+      {
+        question: "Is it safe to run a fridge on a power station?",
+        answer:
+          "Yes, if the station covers the startup surge and is used indoors with ventilation. Disable ice makers and defrost if you can, and keep the door closed.",
+      },
+    ],
     body: [
       {
         type: "p",
@@ -387,6 +472,23 @@ export const guides: Article[] = [
     imageAlt: "Portable solar panel connected to a power station",
     featured: true,
     relatedSlugs: ["foldable-vs-rigid-solar-panels", "what-to-know-before-buying-a-solar-generator"],
+    faq: [
+      {
+        question: "Can I use any solar panel with my power station?",
+        answer:
+          "Only if the panel's voltage fits the station's input window and you have the right connector. Exceeding the maximum voltage can damage the station.",
+      },
+      {
+        question: "How many watts of solar do I need?",
+        answer:
+          "A rough rule is 25-40% of the battery capacity in Wh: 250-400W of panels for a 1,000Wh station. Shade and angle will reduce real output.",
+      },
+      {
+        question: "Can I mix different solar panels?",
+        answer:
+          "It is possible but inefficient: panels in a string perform near the weakest one. Use identical panels, or charge one at a time.",
+      },
+    ],
     body: [
       {
         type: "p",
@@ -448,6 +550,23 @@ export const guides: Article[] = [
     imageAlt: "Solar generator setup with panels and a power station",
     featured: false,
     relatedSlugs: ["choosing-a-solar-panel-for-your-power-station", "how-to-choose-a-portable-power-station"],
+    faq: [
+      {
+        question: "Is a solar generator worth it?",
+        answer:
+          "If you want quiet, fume-free backup for essentials and accept limited runtime, yes. If you need days of heavy load, a generator or a larger installed system makes more sense.",
+      },
+      {
+        question: "What comes with a solar generator?",
+        answer:
+          "Usually a power station and one panel, sometimes a cable set. Check the panel wattage against the battery capacity; bundles are often under-panelled.",
+      },
+      {
+        question: "Can I charge a solar generator from the wall?",
+        answer:
+          "Yes, most support AC charging, which is much faster than solar. Solar matters when the grid is out.",
+      },
+    ],
     body: [
       {
         type: "p",
@@ -525,6 +644,23 @@ export const guides: Article[] = [
     imageAlt: "Portable power station at a campsite",
     featured: false,
     relatedSlugs: ["how-to-choose-a-portable-power-station", "choosing-a-solar-panel-for-your-power-station"],
+    faq: [
+      {
+        question: "What size power station do I need for camping?",
+        answer:
+          "200-300Wh covers phones, lights and cameras; 500-1,000Wh runs a laptop, fan and small appliances; 1-2kWh suits a family basecamp with a cooler.",
+      },
+      {
+        question: "Can I bring a power station on a plane?",
+        answer:
+          "Power stations are lithium batteries and are generally not allowed in checked or cabin baggage above small sizes. Check your airline's Wh limit; most stations exceed carry-on limits.",
+      },
+      {
+        question: "How do I charge it while camping?",
+        answer:
+          "Use a folding solar panel sized to the station, or your car's 12V socket. Bring a wall charger for the drive home.",
+      },
+    ],
     body: [
       {
         type: "p",
@@ -594,6 +730,23 @@ export const guides: Article[] = [
     imageAlt: "A modern home with rooftop solar panels and wall-mounted battery backup units",
     featured: true,
     relatedSlugs: ["how-many-watts-to-power-your-home", "portable-power-station-vs-generator"],
+    faq: [
+      {
+        question: "How many kWh do I need for home backup?",
+        answer:
+          "Add your critical loads' daily watt-hours, divide by 0.8 for losses, then multiply by the days of autonomy you want. Essentials often come to 2-5kWh per day.",
+      },
+      {
+        question: "What should I back up first?",
+        answer:
+          "Medical devices, fridge/freezer, lights, router and phone charging. Heating or cooling comes next and changes the size dramatically.",
+      },
+      {
+        question: "Can I install a transfer switch myself?",
+        answer:
+          "No. It involves mains wiring; use a licensed electrician. Back-feeding through an outlet is dangerous and illegal in many places.",
+      },
+    ],
     body: [
       {
         type: "p",
@@ -671,6 +824,23 @@ export const guides: Article[] = [
       "Wall-mounted home battery units beside a teardown of lithium battery cells and a battery management board",
     featured: false,
     relatedSlugs: ["what-does-1000wh-mean", "how-to-choose-a-portable-power-station"],
+    faq: [
+      {
+        question: "Which lasts longer, LiFePO4 or lithium-ion?",
+        answer:
+          "LiFePO4 typically: often 2,000-6,000 cycles versus 500-1,000 for NMC. The warranty is often the more honest indicator.",
+      },
+      {
+        question: "Is LiFePO4 safer?",
+        answer:
+          "It is generally more thermally stable, though all lithium batteries need care. Buy certified products from reputable sellers.",
+      },
+      {
+        question: "Is LiFePO4 better for power banks?",
+        answer:
+          "Not always. For a slim pocket bank, NMC's energy density often wins; for a power station, LFP usually makes more sense.",
+      },
+    ],
     body: [
       {
         type: "p",
@@ -717,6 +887,451 @@ export const guides: Article[] = [
       {
         type: "p",
         text: "For a power station, LFP is the sensible default. For a slim power bank, NMC is often the right compromise. Judge the warranty and the cell quality as much as the chemistry name.",
+      },
+    ],
+  },
+  {
+    slug: "how-long-portable-power-station-cpap",
+    kind: "guide",
+    title: "How Long Will a Portable Power Station Run a CPAP?",
+    excerpt:
+      "CPAP machines are modest loads until the humidifier and heated tube switch on. Here is the real watt-hour math, and how to stretch a battery overnight.",
+    label: "Practical power",
+    topic: "Medical & health",
+    published: "2026-12-20",
+    readingMinutes: 6,
+    author: "Voltix Editorial Team",
+    art: "station-small",
+    featured: false,
+    relatedSlugs: ["what-does-1000wh-mean", "how-to-choose-a-portable-power-station"],
+    faq: [
+      {
+        question: "Can a 300Wh power station run a CPAP all night?",
+        answer:
+          "Without a humidifier, often yes for 5-8 hours. With the humidifier and heated tube on, likely not: those can push the load past 100W and drain 300Wh in 2-3 hours.",
+      },
+      {
+        question: "Is it better to charge a CPAP from AC or DC?",
+        answer:
+          "DC is more efficient if your station has a regulated 12V output and you have the correct cable for your CPAP model. The AC brick adds conversion losses.",
+      },
+      {
+        question: "Will the CPAP turn off when the battery runs low?",
+        answer:
+          "Many stations shut off at a low battery threshold, and the CPAP may stop without warning. Leave headroom, test a full night first, and never rely on an untested setup for life-sustaining use.",
+      },
+    ],
+    body: [
+      {
+        type: "p",
+        text: "A CPAP is one of the most practical reasons to own a portable power station: it is a small, steady load for six to eight hours a night, and losing it matters. But the machine's label hides the biggest variable, which is heated humidification.",
+      },
+      { type: "h2", text: "How much power a CPAP actually uses" },
+      {
+        type: "p",
+        text: "A basic CPAP without a humidifier typically draws 30-60W depending on pressure and model. The heated humidifier can add 100-200W while it is actively heating, and a heated tube adds more. That difference is the gap between a night of comfortable sleep and a dead battery at 2am.",
+      },
+      {
+        type: "table",
+        headers: ["Setup", "Typical draw", "8-hour night"],
+        rows: [
+          ["CPAP, no humidifier", "30-60W", "240-480Wh"],
+          ["CPAP + heated humidifier", "100-150W average", "800-1,200Wh"],
+          ["CPAP + heated tube", "150W+", "1,200Wh+"],
+        ],
+      },
+      {
+        type: "callout",
+        title: "Use your own numbers",
+        text: "These are estimates across models. A plug-in energy meter for one night, with your exact pressure and settings, gives a far better number.",
+      },
+      { type: "h2", text: "How long a station lasts" },
+      {
+        type: "table",
+        headers: ["Station", "No humidifier", "With humidifier"],
+        rows: [
+          ["300Wh", "5-8h", "2-3h"],
+          ["500Wh", "8-14h", "4-5h"],
+          ["1,000Wh", "16-28h", "8-10h"],
+        ],
+      },
+      {
+        type: "p",
+        text: "For a single night without humidification, 500Wh is a comfortable minimum. If you want the humidifier, plan for 1kWh or more, or accept a warmer, drier night.",
+      },
+      { type: "h2", text: "What to check before buying" },
+      {
+        type: "ul",
+        items: [
+          "A regulated 12V DC output and the right DC cable for your CPAP model (more efficient than AC).",
+          "Pass-through or UPS behaviour if you want seamless switchover during an outage.",
+          "A clear display and a low-battery alarm you can hear.",
+          "Enough headroom that the machine does not cut off in the middle of the night.",
+        ],
+      },
+      { type: "h2", text: "How to make it last longer" },
+      {
+        type: "ul",
+        items: [
+          "Turn off the humidifier and heated tube first: it is usually the single biggest saving.",
+          "Use the DC output rather than the AC adapter.",
+          "Keep the station warm in winter; cold lithium batteries lose capacity.",
+          "Recharge from solar during the day if you are off-grid.",
+          "Do a full overnight test before you rely on it.",
+        ],
+      },
+      {
+        type: "callout",
+        title: "Not medical advice",
+        text: "A CPAP is a medical device. This is planning information only. Talk to your doctor or equipment provider about backup options, especially if you depend on it for life-sustaining therapy.",
+      },
+    ],
+  },
+  {
+    slug: "how-many-watts-refrigerator",
+    kind: "guide",
+    title: "How Many Watts Does a Refrigerator Use?",
+    excerpt:
+      "Fridge labels show volts and amps, not the number you need. Here is how to estimate running watts, startup surge and daily watt-hours.",
+    label: "The basics",
+    topic: "Home backup",
+    published: "2026-12-20",
+    readingMinutes: 5,
+    author: "Voltix Editorial Team",
+    art: "station-large",
+    featured: false,
+    relatedSlugs: ["can-a-portable-power-station-run-a-refrigerator", "calculating-home-backup-power-needs"],
+    faq: [
+      {
+        question: "Can a 500W power station run a fridge?",
+        answer:
+          "It may start a small, efficient fridge, but many full-size fridges surge above 500W at compressor startup. Check the station's surge rating, not just continuous watts.",
+      },
+      {
+        question: "How many watts is a fridge on startup?",
+        answer:
+          "Typically two to three times the running watts for a second or two. A 150W fridge can briefly pull 450W or more.",
+      },
+      {
+        question: "Is an inverter fridge easier to back up?",
+        answer:
+          "Yes. Inverter compressors soft-start, so they have a much lower surge and usually lower running watts, which suits a battery station well.",
+      },
+    ],
+    body: [
+      {
+        type: "p",
+        text: "The sticker inside a fridge gives voltage and current, sometimes only a range. For backup power, three numbers matter more: running watts, startup surge and daily watt-hours.",
+      },
+      { type: "h2", text: "Running watts vs startup surge" },
+      {
+        type: "p",
+        text: "A typical full-size fridge draws 100-250W while the compressor runs. When it starts, the motor can pull two to three times that for a second or two. If the station cannot cover the surge, it trips even though the running load looks fine.",
+      },
+      {
+        type: "table",
+        headers: ["Fridge type", "Running watts", "Startup surge"],
+        rows: [
+          ["Full-size, modern", "100-250W", "2-3x"],
+          ["Inverter fridge", "40-80W", "Low (soft start)"],
+          ["Chest freezer", "100-200W", "2-3x"],
+        ],
+      },
+      { type: "h2", text: "From watts to daily watt-hours" },
+      {
+        type: "p",
+        text: "A fridge does not run continuously. In a mild kitchen the compressor might run a third of the day: 150W × 8 running hours is about 1,200Wh per day. Hot weather, a worn seal or an old unit can push that far higher.",
+      },
+      {
+        type: "table",
+        headers: ["Station", "Realistic fridge backup"],
+        rows: [
+          ["300Wh", "A few hours"],
+          ["1,000Wh", "12-20 hours"],
+          ["2,000Wh", "1-2 days"],
+          ["2,000Wh + solar", "Potentially days in good sun"],
+        ],
+      },
+      { type: "h2", text: "How to check your own fridge" },
+      {
+        type: "ul",
+        items: [
+          "Use a plug-in energy meter for 24 hours; it measures real consumption.",
+          "Check the compressor label for volts and amps.",
+          "Add 30% in hot climates or if the fridge is old.",
+        ],
+      },
+      { type: "h2", text: "Tips to stretch runtime" },
+      {
+        type: "ul",
+        items: [
+          "Keep the door closed and pre-cool before an outage.",
+          "Disable ice makers and defrost cycles where possible.",
+          "A full fridge holds cold better; frozen water bottles help.",
+          "Plug the station directly into the fridge, not into a power strip.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "can-solar-generator-run-space-heater",
+    kind: "guide",
+    title: "Can a Solar Generator Run a Space Heater?",
+    excerpt:
+      "A heater is one of the worst loads for a battery: technically possible, practically short-lived. The math, and what actually keeps you warm off-grid.",
+    label: "Practical power",
+    topic: "Home backup",
+    published: "2026-12-20",
+    readingMinutes: 5,
+    author: "Voltix Editorial Team",
+    art: "station-large",
+    featured: false,
+    relatedSlugs: ["what-does-1000wh-mean", "how-to-choose-a-portable-power-station"],
+    faq: [
+      {
+        question: "Can a 2,000Wh station run a heater overnight?",
+        answer:
+          "No. At 1,500W you get roughly an hour of usable energy, so overnight heating would need 5-10kWh.",
+      },
+      {
+        question: "What is the most efficient electric heater?",
+        answer:
+          "All resistive heaters are close to 100% efficient, so the real gains come from insulation and from heat pumps, which move heat rather than generate it.",
+      },
+      {
+        question: "Is running a heater on a battery safe?",
+        answer:
+          "It can be, if the station's continuous rating covers the heater and you avoid daisy-chained extension cords. Heaters are among the highest-draw household devices.",
+      },
+    ],
+    body: [
+      {
+        type: "p",
+        text: "Technically yes, if the station's inverter has enough continuous output. Practically, heating with a battery empties it fast: a heater is a high, sustained resistive load, the opposite of what batteries are good at.",
+      },
+      { type: "h2", text: "How many watts a space heater uses" },
+      {
+        type: "table",
+        headers: ["Heater setting", "Watts"],
+        rows: [
+          ["Low", "500-750W"],
+          ["Medium", "1,000-1,200W"],
+          ["High", "1,500-1,800W"],
+        ],
+      },
+      { type: "h2", text: "Runtime math" },
+      {
+        type: "p",
+        text: "Usable AC energy is roughly 80% of capacity. A 1,000Wh station gives about 800Wh: roughly 32 minutes at 1,500W. A 2,000Wh station gives about an hour.",
+      },
+      {
+        type: "table",
+        headers: ["Station", "At 750W", "At 1,500W"],
+        rows: [
+          ["1,000Wh", "~1 hour", "~30-35 minutes"],
+          ["2,000Wh", "~2 hours", "~1 hour"],
+        ],
+      },
+      {
+        type: "callout",
+        title: "Watch the inverter limit",
+        text: "A 1,500W heater may trip a 1,800W inverter at startup, and some heaters have no thermostat in low mode, so they draw continuously.",
+      },
+      { type: "h2", text: "Why heating is different" },
+      {
+        type: "p",
+        text: "Lights and laptops are small and intermittent. Heat is continuous and huge: keeping one room warm for a night can need 5-10kWh, which is far more than a portable station holds and far more than it costs to run a fuel heater.",
+      },
+      { type: "h2", text: "Better ways to stay warm off-grid" },
+      {
+        type: "ul",
+        items: [
+          "A diesel or petrol heater, vented properly, for real heat.",
+          "A 12V heated blanket (50-100W) for personal warmth at a fraction of the draw.",
+          "Better insulation, window covers and a smaller heated space.",
+          "Propane heating only with ventilation and a carbon monoxide alarm.",
+          "A heat pump (mini-split) moves more heat per watt, though it is still a large load.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-charge-power-station-solar-panels",
+    kind: "guide",
+    title: "How to Charge a Power Station with Solar Panels",
+    excerpt:
+      "Voltage first, watts second, connectors third. A step-by-step guide to charging a portable power station from the sun without damaging it.",
+    label: "Solar",
+    topic: "Solar & battery basics",
+    published: "2026-12-20",
+    readingMinutes: 6,
+    author: "Voltix Editorial Team",
+    art: "panel-foldable",
+    featured: false,
+    relatedSlugs: ["choosing-a-solar-panel-for-your-power-station", "foldable-vs-rigid-solar-panels"],
+    faq: [
+      {
+        question: "Can I charge a power station directly from a solar panel?",
+        answer:
+          "Yes, if the station has a built-in solar input. A bare panel connected to a standalone battery needs a charge controller; most stations include MPPT control already.",
+      },
+      {
+        question: "Do I need an MPPT controller?",
+        answer:
+          "Most portable power stations have one built in. If you are charging a separate battery, use an MPPT or PWM charge controller rated for the panel's voltage and current.",
+      },
+      {
+        question: "Can I use two different solar panels?",
+        answer:
+          "Ideally not. Mismatched panels in the same string perform near the weakest one. Use identical panels, or charge from one at a time.",
+      },
+    ],
+    body: [
+      {
+        type: "p",
+        text: "Solar charging is simple when the numbers line up: the panel's voltage must fit the station's input window, the watts should be near its limit, and the connector must match.",
+      },
+      { type: "h2", text: "1. Check the station's solar input window" },
+      {
+        type: "p",
+        text: "Look for something like “11-60V, 15A, 500W max”. The panel's open-circuit voltage (Voc) must stay below the maximum, with margin for cold weather, which raises voltage. Slightly under is safe; over can damage the controller.",
+      },
+      { type: "h2", text: "2. Size the array" },
+      {
+        type: "table",
+        headers: ["Station", "Panel watts", "Full charge, good sun"],
+        rows: [
+          ["500Wh", "100-200W", "4-8 hours"],
+          ["1,000Wh", "200-400W", "3-6 hours"],
+          ["2,000Wh", "400-800W", "3-6 hours"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Aim for 25-40% of capacity in panel watts. Slight oversizing helps in weak sun; the station caps input anyway.",
+      },
+      { type: "h2", text: "3. Get the connectors right" },
+      {
+        type: "ul",
+        items: [
+          "Panels usually use MC4; stations use XT60/XT60i, DC8020, Anderson or a barrel plug.",
+          "Use a proper adapter cable and check polarity before connecting.",
+          "Keep cable runs short and thick to reduce voltage drop.",
+        ],
+      },
+      { type: "h2", text: "4. Angle and shade" },
+      {
+        type: "p",
+        text: "Point the panel toward the sun, roughly at your latitude's angle, and keep it out of shade. Even a small shadow across a panel can cut output sharply. Cool panels produce more than hot ones.",
+      },
+      { type: "h2", text: "Why is it charging so slowly?" },
+      {
+        type: "ul",
+        items: [
+          "Partial shade or a bad angle.",
+          "Cloud cover: expect a fraction of the rated watts.",
+          "Voltage too low or too high for the station's MPPT window.",
+          "The station's input current limit is being reached.",
+          "Panels wired in a mismatched series/parallel configuration.",
+          "Dirty or damaged panel surface.",
+        ],
+      },
+      {
+        type: "callout",
+        title: "Never exceed the voltage limit",
+        text: "Over-voltage can damage the charge controller and is usually not covered by warranty. Under-wattage only charges slowly.",
+      },
+    ],
+  },
+  {
+    slug: "apartment-backup-power",
+    kind: "guide",
+    title: "Portable Power for Apartment Backup: What to Buy",
+    excerpt:
+      "No transfer switch, no generator on the balcony. How to size and safely use a battery station when the power goes out in an apartment.",
+    label: "Home backup",
+    topic: "Home backup",
+    published: "2026-12-20",
+    readingMinutes: 5,
+    author: "Voltix Editorial Team",
+    art: "station-small",
+    featured: false,
+    relatedSlugs: ["calculating-home-backup-power-needs", "how-many-watts-to-power-your-home"],
+    faq: [
+      {
+        question: "Can I use a generator in an apartment?",
+        answer:
+          "Not indoors, and on most balconies it is both dangerous and against the rules. Carbon monoxide is the risk. Use a battery station instead.",
+      },
+      {
+        question: "How much capacity do I need for a fridge in an apartment?",
+        answer:
+          "About 1kWh gets you half a day of typical fridge use; 2kWh gets you roughly a day.",
+      },
+      {
+        question: "Can I run devices while the station charges from the wall?",
+        answer:
+          "Many stations support pass-through charging, but not all, and some throttle output while charging. Check the manual for your model.",
+      },
+    ],
+    body: [
+      {
+        type: "p",
+        text: "In an apartment you usually cannot install a transfer switch, run a generator, or mount solar panels. A battery station is the practical way to keep essentials alive during an outage.",
+      },
+      { type: "h2", text: "What actually matters during an outage" },
+      {
+        type: "ul",
+        items: [
+          "Fridge or freezer",
+          "Router and phone charging",
+          "A few lights",
+          "Medical devices",
+          "A fan in summer",
+        ],
+      },
+      {
+        type: "p",
+        text: "Heating is usually not feasible on battery power; see our space heater guide for why.",
+      },
+      { type: "h2", text: "Sizing for 4 hours vs 24 hours" },
+      {
+        type: "table",
+        headers: ["Load", "Watts", "4 hours", "24 hours"],
+        rows: [
+          ["Fridge (average)", "75W", "300Wh", "1,800Wh"],
+          ["Router + laptop", "80W", "320Wh", "1,920Wh"],
+          ["Lights", "30W", "120Wh", "720Wh"],
+          ["Phone", "15W", "60Wh", "360Wh"],
+        ],
+      },
+      {
+        type: "p",
+        text: "A four-hour essentials plan fits in 500Wh-1kWh. A full-day plan needs 2-4kWh, or a smaller battery topped up with solar.",
+      },
+      { type: "h2", text: "Indoor safety" },
+      {
+        type: "ul",
+        items: [
+          "Never run a fuel generator indoors or in an enclosed balcony.",
+          "Keep stations out of walkways and away from water.",
+          "Do not back-feed the wall: use the station's own outlets.",
+          "Avoid daisy-chained power strips and leave ventilation around the unit.",
+        ],
+      },
+      { type: "h2", text: "Solar from an apartment" },
+      {
+        type: "p",
+        text: "A small folding panel on a sunny balcony can realistically add 50-100W. Through window glass, output drops a lot. Plan on wall charging as your main method and solar as a top-up.",
+      },
+      { type: "h2", text: "A sensible starter kit" },
+      {
+        type: "ul",
+        items: [
+          "500-1,000Wh LiFePO4 station with USB-C and AC outputs",
+          "100-200W folding solar panel (optional)",
+          "USB-C cables, a headlamp and a small power bank",
+        ],
       },
     ],
   },
