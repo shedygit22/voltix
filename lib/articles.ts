@@ -24,7 +24,7 @@ export const guides: Article[] = [
     image: "/images/guides/how-to-choose-a-portable-power-station.jpg",
     imageAlt: "Portable power stations of different sizes displayed on a table",
     featured: true,
-    relatedProductIds: ["ecoflow-delta-2", "bluetti-ac200l", "bluetti-eb3a"],
+    relatedProductIds: ["ecoflow-delta-2-max", "bluetti-ac200l", "bluetti-eb3a"],
     relatedSlugs: ["what-does-1000wh-mean", "portable-power-station-vs-generator"],
     body: [
       {
