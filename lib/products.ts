@@ -522,6 +522,46 @@ export const products: Product[] = [
     featured: false,
     preview: true,
   },
+  {
+    id: "bluetti-ac50p",
+    slug: "bluetti-ac50p",
+    name: "AC50P Portable Power Station",
+    brand: "BLUETTI",
+    category: "solar-power-stations",
+    useCase: "Camping and outdoor power",
+    tagline: "A compact 504Wh station with 700W output and fast Turbo charging.",
+    description:
+      "The AC50P is BLUETTI's small-but-capable camping station: 504Wh of LiFePO4 storage, a 700W pure sine wave inverter and 200W of solar input. Turbo mode refills it from a wall outlet in about 80 minutes, and BLUETTI's Power Lifting mode lets it drive resistive loads up to 1,200W while the actual operating power stays at 700W.",
+    art: "station-small",
+    specs: {
+      capacityWh: 504,
+      outputW: 700,
+      chemistry: "LiFePO4",
+      solarInputW: 200,
+    },
+    advantages: [
+      "LiFePO4 cells rated for 3,000+ cycles, with a 5-year warranty",
+      "700W AC output, plus Power Lifting up to 1,200W for resistive loads",
+      "80% AC recharge in about 50 minutes in Turbo mode",
+      "Light enough to carry at roughly 6.9kg",
+    ],
+    limitations: [
+      "200W solar input is modest for the capacity",
+      "Power Lifting only suits resistive loads; real operating power stays 700W",
+      "Motor and compressor loads can surge and overload it",
+      "No battery expansion",
+    ],
+    bestFor: ["Weekend camping", "Small emergency backup", "Balcony and desk power"],
+    source: "BLUETTI published specifications",
+    sourceUrl: "https://www.bluettipower.eu/nl/products/ac50p-portable-power-station",
+    affiliateUrl: "https://s.click.aliexpress.com/e/_c3AO35i9",
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-20",
+    availability: "check",
+    featured: false,
+    preview: false,
+  },
 ];
 
 export function getProduct(slug: string): Product | undefined {
