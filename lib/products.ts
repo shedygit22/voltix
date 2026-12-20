@@ -1,0 +1,558 @@
+import type { Product, CategorySlug } from "./types";
+
+/**
+ * Product catalogue.
+ *
+ * Everything about a product lives here, separate from the page components.
+ * To add a product: copy an entry, give it a unique `id` and `slug`, and fill
+ * in what you can verify. Leave a field null rather than guessing.
+ *
+ * These entries are preview listings: they use manufacturer-published
+ * specifications, carry no price or rating, and have no affiliate URL yet.
+ * After affiliate approval, paste the approved URL into `affiliateUrl`.
+ */
+export const products: Product[] = [
+  {
+    id: "ecoflow-delta-2",
+    slug: "ecoflow-delta-2",
+    name: "DELTA 2 Portable Power Station",
+    brand: "EcoFlow",
+    category: "solar-power-stations",
+    useCase: "Home backup power",
+    tagline: "A mid-size LiFePO4 station built for expandable home backup.",
+    description:
+      "The DELTA 2 sits in the popular 1kWh class: enough to keep a fridge, router and lights running through a short outage, and light enough to move between rooms or load into a car. EcoFlow supports it with add-on batteries and a wide accessory ecosystem, which is a large part of its appeal.",
+    art: "station-large",
+    image: "/images/products/ecoflow-delta-2.jpg",
+    specs: {
+      capacityWh: 1024,
+      outputW: 1800,
+      chemistry: "LiFePO4",
+      solarInputW: 500,
+    },
+    advantages: [
+      "Expandable capacity with compatible add-on batteries",
+      "Wide solar input range suits several panel sizes",
+      "Fast AC recharging for its class",
+    ],
+    limitations: [
+      "Heavy enough that one person will feel it on stairs",
+      "Accessories and extra batteries add significantly to total cost",
+      "Cooling fans can be noticeable under heavy load",
+      "EcoFlow has discontinued it in some markets; check local availability",
+    ],
+    bestFor: ["Homeowners wanting short-outage backup", "Van and RV setups", "Camping with appliances"],
+    source: "Manufacturer-published specifications",
+    sourceUrl: null,
+    affiliateUrl: null,
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-19",
+    availability: "check",
+    featured: true,
+    preview: true,
+  },
+  {
+    id: "bluetti-ac200l",
+    slug: "bluetti-ac200l",
+    name: "AC200L Portable Power Station",
+    brand: "BLUETTI",
+    category: "solar-power-stations",
+    useCase: "High-capacity power stations",
+    tagline: "A 2kWh workhorse for serious backup and off-grid use.",
+    description:
+      "With roughly 2kWh of LiFePO4 storage and a 2400W inverter, the AC200L is aimed at people who want to run real appliances, not just phones and a laptop. It is a poor fit for casual day trips because of its size and weight, but a strong candidate for a home backup shelf or a cabin.",
+    art: "station-large",
+    image: "/images/products/bluetti-ac200l.jpg",
+    specs: {
+      capacityWh: 2048,
+      outputW: 2400,
+      chemistry: "LiFePO4",
+      solarInputW: 1200,
+    },
+    advantages: [
+      "Large capacity for fridges, tools and longer outages",
+      "High continuous output handles many household appliances",
+      "Very high solar input ceiling for fast off-grid charging",
+    ],
+    limitations: [
+      "Heavy; treat it as semi-portable rather than carry-on",
+      "Needs a substantial solar array to make use of its input limit",
+      "Overkill (and over budget) for camping basics",
+      "Listed as discontinued on BLUETTI's US store; check local availability",
+    ],
+    bestFor: ["Whole-home short backup", "Cabin and off-grid living", "Power tools on site"],
+    source: "Manufacturer-published specifications",
+    sourceUrl: null,
+    affiliateUrl: null,
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-19",
+    availability: "check",
+    featured: true,
+    preview: true,
+  },
+  {
+    id: "jackery-explorer-1000-v2",
+    slug: "jackery-explorer-1000-v2",
+    name: "Explorer 1000 v2",
+    brand: "Jackery",
+    category: "solar-power-stations",
+    useCase: "Camping and outdoor power",
+    tagline: "A familiar 1kWh camping companion, now on LiFePO4.",
+    description:
+      "The Explorer 1000 v2 is the outdoor-focused option in the 1kWh class: relatively easy to carry, simple to use, and designed to pair with Jackery's folding panels. It is a good match for weekend campers who want to run a cooler, lights and cameras without a generator.",
+    art: "station-large",
+    image: "/images/products/jackery-explorer-1000-v2.jpg",
+    specs: {
+      capacityWh: 1024,
+      outputW: 1500,
+      chemistry: "LiFePO4",
+      solarInputW: 400,
+    },
+    advantages: [
+      "Straightforward controls and a clear display",
+      "LiFePO4 chemistry with a long cycle rating",
+      "Well matched to a large ecosystem of folding panels",
+    ],
+    limitations: [
+      "Lower output than some rivals at a similar capacity",
+      "Proprietary panel connectors can push you into one ecosystem",
+      "Not expandable like some competitors",
+      "Capacity differs by edition (1,024Wh on the 2027 edition; earlier units listed 1,070Wh)",
+    ],
+    bestFor: ["Weekend camping", "Tailgating", "Light home backup"],
+    source: "Manufacturer-published specifications",
+    sourceUrl: null,
+    affiliateUrl: null,
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-19",
+    availability: "check",
+    featured: false,
+    preview: true,
+  },
+  {
+    id: "anker-solix-c1000",
+    slug: "anker-solix-c1000",
+    name: "SOLIX C1000",
+    brand: "Anker",
+    category: "solar-power-stations",
+    useCase: "Camping and outdoor power",
+    tagline: "A compact 1kWh station with a high solar input for its size.",
+    description:
+      "Anker's C1000 targets the overlap between camping and light home backup, with a 1kWh LiFePO4 battery and a 1800W inverter in a reasonably compact shell. The high solar input ceiling makes it interesting for anyone who wants to recharge from panels rather than a wall outlet.",
+    art: "station-large",
+    image: "/images/products/anker-solix-c1000.jpg",
+    specs: {
+      capacityWh: 1056,
+      outputW: 1800,
+      chemistry: "LiFePO4",
+      solarInputW: 600,
+    },
+    advantages: [
+      "Strong solar input for its capacity class",
+      "Compact footprint compared with some 1kWh stations",
+      "Fast wall charging",
+    ],
+    limitations: [
+      "Fewer expansion options than modular systems",
+      "App features vary by region",
+      "Output is good but not exceptional for the class",
+    ],
+    bestFor: ["Camping with solar charging", "Remote work off-grid", "Apartment backup"],
+    source: "Manufacturer-published specifications",
+    sourceUrl: null,
+    affiliateUrl: null,
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-19",
+    availability: "check",
+    featured: false,
+    preview: true,
+  },
+  {
+    id: "bluetti-eb3a",
+    slug: "bluetti-eb3a",
+    name: "EB3A Portable Power Station",
+    brand: "BLUETTI",
+    category: "solar-power-stations",
+    useCase: "Budget-friendly power stations",
+    tagline: "A small, affordable entry point to LiFePO4 portable power.",
+    description:
+      "The EB3A is a compact ~250Wh station for lights, laptops, phones and a small fan. It will not run a fridge for long, but it is light, relatively inexpensive, and a sensible first station for camping or desk backup.",
+    art: "station-small",
+    image: "/images/products/bluetti-eb3a.jpg",
+    specs: {
+      capacityWh: 268,
+      outputW: 600,
+      chemistry: "LiFePO4",
+      solarInputW: 200,
+    },
+    advantages: [
+      "Light and easy to carry",
+      "LiFePO4 cells at an entry-level size",
+      "Useful mix of AC, USB and DC outputs",
+    ],
+    limitations: [
+      "Small capacity limits appliance use",
+      "Modest output for resistive loads like kettles",
+      "Not a substitute for a home backup system",
+      "Out of stock or discontinued in some regions",
+    ],
+    bestFor: ["First-time buyers", "Camping basics", "Desk and router backup"],
+    source: "Manufacturer-published specifications",
+    sourceUrl: null,
+    affiliateUrl: null,
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-19",
+    availability: "check",
+    featured: false,
+    preview: true,
+  },
+  {
+    id: "ecoflow-river-2",
+    slug: "ecoflow-river-2",
+    name: "RIVER 2 Portable Power Station",
+    brand: "EcoFlow",
+    category: "solar-power-stations",
+    useCase: "Portable power for travel",
+    tagline: "A light 256Wh station for carry-on-sized power.",
+    description:
+      "The RIVER 2 is the small, travel-friendly end of EcoFlow's range: around 256Wh, a 300W inverter, and a weight that makes it realistic to carry on a road trip. It suits phones, laptops, cameras, a fan and lighting, not heating appliances.",
+    art: "station-small",
+    image: "/images/products/ecoflow-river-2.jpg",
+    specs: {
+      capacityWh: 256,
+      outputW: 300,
+      chemistry: "LiFePO4",
+      solarInputW: 110,
+    },
+    advantages: [
+      "Easy to carry and store",
+      "Fast wall recharge for its size",
+      "LiFePO4 chemistry with a long cycle rating",
+    ],
+    limitations: [
+      "300W output excludes most heating devices",
+      "Small solar input means slow solar charging",
+      "Limited capacity for multi-day trips",
+    ],
+    bestFor: ["Road trips", "Creators powering cameras", "Emergency lighting"],
+    source: "Manufacturer-published specifications",
+    sourceUrl: null,
+    affiliateUrl: null,
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-19",
+    availability: "check",
+    featured: false,
+    preview: true,
+  },
+  {
+    id: "jackery-solarsaga-100",
+    slug: "jackery-solarsaga-100",
+    name: "SolarSaga 100W Folding Solar Panel",
+    brand: "Jackery",
+    category: "solar-panels",
+    useCase: "Foldable solar panels",
+    tagline: "A 100W folding panel designed to pair with Jackery stations.",
+    description:
+      "The SolarSaga 100 is a classic folding panel with a carry handle and a built-in stand. It is the simplest way to add solar to a Jackery station, though its proprietary connector makes it less flexible with other brands without an adapter.",
+    art: "panel-foldable",
+    image: "/images/products/jackery-solarsaga-100.jpg",
+    specs: { panelWatts: 100 },
+    advantages: [
+      "Folds flat with a handle for transport",
+      "Integrated stand for angling toward the sun",
+      "Plug-and-play with Jackery power stations",
+    ],
+    limitations: [
+      "Connector is proprietary without an adapter",
+      "100W is modest for larger stations",
+      "Output drops sharply in partial shade",
+    ],
+    bestFor: ["Jackery owners", "Car camping", "Emergency panel storage"],
+    source: "Manufacturer-published specifications",
+    sourceUrl: null,
+    affiliateUrl: null,
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-19",
+    availability: "check",
+    featured: true,
+    preview: true,
+  },
+  {
+    id: "renogy-100w-solar-suitcase",
+    slug: "renogy-100w-solar-suitcase",
+    name: "100W Foldable Solar Suitcase",
+    brand: "Renogy",
+    category: "solar-panels",
+    useCase: "Foldable solar panels",
+    tagline: "A rugged folding panel with standard connectors and a controller option.",
+    description:
+      "Renogy's folding suitcase is a practical, widely available panel for camping and small off-grid setups. Versions with an integrated charge controller can feed a battery directly, while the standard MC4 output works with many power stations via an adapter.",
+    art: "panel-foldable",
+    image: "/images/products/renogy-100w-solar-suitcase.jpg",
+    specs: { panelWatts: 100 },
+    advantages: [
+      "Standard MC4 connectors work with many stations via adapters",
+      "Available with or without an integrated charge controller",
+      "Sturdy folding frame and protective case",
+    ],
+    limitations: [
+      "Heavier than minimalist folding panels",
+      "Controller versions need compatible battery wiring",
+      "Rated watts assume ideal sun",
+    ],
+    bestFor: ["Camping", "Small off-grid batteries", "Van setups"],
+    source: "Manufacturer-published specifications",
+    sourceUrl: null,
+    affiliateUrl: null,
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-19",
+    availability: "check",
+    featured: false,
+    preview: true,
+  },
+  {
+    id: "ecoflow-110w-solar-panel",
+    slug: "ecoflow-110w-solar-panel",
+    name: "110W Portable Solar Panel",
+    brand: "EcoFlow",
+    category: "solar-panels",
+    useCase: "Portable solar panels",
+    tagline: "A slim folding panel for EcoFlow stations.",
+    description:
+      "A lightweight folding panel in the 100W class, designed to work with EcoFlow's solar inputs and carry handles. Good for topping up a RIVER or DELTA over a day of camping; like all portable panels, expect well below the rated wattage in anything but good sun.",
+    art: "panel-foldable",
+    image: "/images/products/ecoflow-110w-solar-panel.jpg",
+    specs: { panelWatts: 110 },
+    advantages: [
+      "Light and easy to pack",
+      "Works directly with EcoFlow station inputs",
+      "Folding design with adjustable angle",
+    ],
+    limitations: [
+      "Best compatibility is within the EcoFlow ecosystem",
+      "Small for charging larger stations quickly",
+      "Sensitive to shade and angle",
+    ],
+    bestFor: ["EcoFlow owners", "Hiking and car camping", "Backup charging"],
+    source: "Manufacturer-published specifications",
+    sourceUrl: null,
+    affiliateUrl: null,
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-19",
+    availability: "check",
+    featured: false,
+    preview: true,
+  },
+  {
+    id: "renogy-200w-rigid-panel",
+    slug: "renogy-200w-rigid-panel",
+    name: "200W Rigid Solar Panel",
+    brand: "Renogy",
+    category: "solar-panels",
+    useCase: "Rigid solar panels",
+    tagline: "A fixed panel for roofs, sheds and permanent off-grid arrays.",
+    description:
+      "Rigid panels are the best value per watt, but they are meant to be mounted. This 200W class panel suits a shed, camper roof or small off-grid system with a charge controller. It is not something you fold into a car boot for a weekend.",
+    art: "panel-rigid",
+    image: "/images/products/renogy-200w-rigid-panel.jpg",
+    specs: { panelWatts: 200 },
+    advantages: [
+      "Better price per watt than folding panels",
+      "Durable aluminium frame and glass surface",
+      "Scales well by adding identical panels",
+    ],
+    limitations: [
+      "Requires mounting and a charge controller for battery use",
+      "Not portable; heavy and fragile to transport",
+      "Needs planning for angle and shading",
+    ],
+    bestFor: ["Sheds and cabins", "Van roofs", "Small off-grid arrays"],
+    source: "Manufacturer-published specifications",
+    sourceUrl: null,
+    affiliateUrl: null,
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-19",
+    availability: "check",
+    featured: true,
+    preview: true,
+  },
+  {
+    id: "anker-737-power-bank",
+    slug: "anker-737-power-bank",
+    name: "737 Power Bank (PowerCore 24K)",
+    brand: "Anker",
+    category: "power-banks",
+    useCase: "High-capacity power banks",
+    tagline: "A 24,000mAh laptop-class bank with a smart display.",
+    description:
+      "A large-capacity USB-C power bank aimed at laptops, tablets and travel. The display shows remaining capacity and port status, which is genuinely useful at this size. Check that your laptop's required wattage is supported by a single port before buying.",
+    art: "powerbank",
+    image: "/images/products/anker-737-power-bank.jpg",
+    specs: { batteryMah: 24000, maxOutputW: 140, chemistry: "Lithium-ion" },
+    advantages: [
+      "Enough capacity for multiple laptop charges",
+      "Informative display",
+      "High output for a travel bank",
+    ],
+    limitations: [
+      "Heavy compared with everyday banks",
+      "140W is shared across ports, not available on each at once",
+      "Premium price",
+    ],
+    bestFor: ["Digital nomads", "Laptop travel", "Photo and video shoots"],
+    source: "Manufacturer-published specifications",
+    sourceUrl: null,
+    affiliateUrl: null,
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-19",
+    availability: "check",
+    featured: true,
+    preview: true,
+  },
+  {
+    id: "anker-prime-power-bank",
+    slug: "anker-prime-power-bank",
+    name: "Prime Power Bank (20,000mAh, 200W)",
+    brand: "Anker",
+    category: "power-banks",
+    useCase: "Fast-charging power banks",
+    tagline: "A 20,000mAh bank with high-wattage USB-C output.",
+    description:
+      "The Prime line focuses on speed: a 200W class output can charge demanding laptops and fast-charge phones, while the 20,000mAh capacity keeps it in the practical travel range. It sits just under the common 100Wh airline limit, which is a real advantage over larger banks.",
+    art: "powerbank",
+    image: "/images/products/anker-prime-power-bank.jpg",
+    specs: { batteryMah: 20000, maxOutputW: 200, chemistry: "Lithium-ion" },
+    advantages: [
+      "High single-port output for laptops",
+      "Sits under the typical 100Wh airline limit",
+      "Compact for its capacity",
+    ],
+    limitations: [
+      "High output requires a compatible cable and device",
+      "Can get warm under sustained fast charging",
+      "Premium pricing",
+    ],
+    bestFor: ["Laptop users", "Frequent flyers", "Phone and camera charging"],
+    source: "Manufacturer-published specifications",
+    sourceUrl: null,
+    affiliateUrl: null,
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-19",
+    availability: "check",
+    featured: false,
+    preview: true,
+  },
+  {
+    id: "anker-737-charger",
+    slug: "anker-737-charger",
+    name: "737 Charger (GaNPrime 120W)",
+    brand: "Anker",
+    category: "power-banks",
+    useCase: "USB-C charging accessories",
+    tagline: "A compact 120W GaN charger with multiple ports.",
+    description:
+      "A wall charger, not a battery, but an essential companion to fast power banks and laptops. GaN designs are smaller and cooler than older chargers at the same wattage. Check how the total output is split when several ports are in use.",
+    art: "charger",
+    image: "/images/products/anker-737-charger.jpg",
+    specs: { maxOutputW: 120 },
+    advantages: [
+      "Charges laptops and phones from one brick",
+      "Compact GaN design",
+      "Multiple USB-C ports",
+    ],
+    limitations: [
+      "Total wattage is shared across ports",
+      "Requires capable cables for full speed",
+      "Needs the right regional plug or adapter",
+    ],
+    bestFor: ["Laptop travel", "Desk setups", "Pairing with power banks"],
+    source: "Manufacturer-published specifications",
+    sourceUrl: null,
+    affiliateUrl: null,
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-19",
+    availability: "check",
+    featured: false,
+    preview: true,
+  },
+  {
+    id: "ugreen-nexode-power-bank",
+    slug: "ugreen-nexode-power-bank",
+    name: "Nexode 145W Power Bank (25,000mAh)",
+    brand: "UGREEN",
+    category: "power-banks",
+    useCase: "High-capacity power banks",
+    tagline: "A very high-capacity travel bank with 145W-class output.",
+    description:
+      "A large-capacity bank for people who carry several devices. At this size, airline limits become a practical concern: check the exact watt-hours printed on the unit and your airline's rules before flying. It is best treated as a bag item, not a pocket one.",
+    art: "powerbank",
+    image: "/images/products/ugreen-nexode-power-bank.jpg",
+    specs: { batteryMah: 25000, maxOutputW: 145, chemistry: "Lithium-ion" },
+    advantages: [
+      "Very high capacity for multi-device trips",
+      "High USB-C output for laptops",
+      "Digital display for remaining charge",
+    ],
+    limitations: [
+      "Recharge input is capped at 65W",
+      "Heavy",
+      "Slower to recharge itself than smaller banks",
+    ],
+    bestFor: ["Long trips", "Multi-device charging", "Remote work"],
+    source: "Manufacturer-published specifications",
+    sourceUrl: null,
+    affiliateUrl: null,
+    price: null,
+    currency: "USD",
+    lastVerified: "2026-12-19",
+    availability: "check",
+    featured: false,
+    preview: true,
+  },
+];
+
+export function getProduct(slug: string): Product | undefined {
+  return products.find((p) => p.slug === slug);
+}
+
+export function getProductById(id: string): Product | undefined {
+  return products.find((p) => p.id === id);
+}
+
+export function productsByCategory(category: CategorySlug): Product[] {
+  return products.filter((p) => p.category === category);
+}
+
+export function featuredProducts(category?: CategorySlug, limit = 4): Product[] {
+  const pool = category ? productsByCategory(category) : products;
+  const featured = pool.filter((p) => p.featured);
+  const rest = pool.filter((p) => !p.featured);
+  return [...featured, ...rest].slice(0, limit);
+}
+
+export function relatedProducts(product: Product, limit = 3): Product[] {
+  return products
+    .filter((p) => p.id !== product.id)
+    .sort((a, b) => {
+      const score = (p: Product) => (p.category === product.category ? 2 : 0) + (p.useCase === product.useCase ? 1 : 0);
+      return score(b) - score(a);
+    })
+    .slice(0, limit);
+}
+
+export function useCases(category: CategorySlug): string[] {
+  return Array.from(new Set(productsByCategory(category).map((p) => p.useCase)));
+}

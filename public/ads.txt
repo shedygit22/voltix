@@ -1,0 +1,11 @@
+# ads.txt - Authorized Digital Sellers
+#
+# Adsterra does not provide an ads.txt line by default, because its
+# advertisers do not require one. Ads work without this file.
+#
+# If you still want a line (some buyers like to see it), ask Adsterra support
+# or your account manager for the ads.txt details, then add it below:
+#
+# adsterra.com, PUBLISHER_ID, DIRECT, CERTIFICATION_AUTHORITY_ID
+#
+# An ads.txt with no active lines is valid and simply authorizes no sellers.
