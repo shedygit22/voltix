@@ -533,6 +533,7 @@ export const products: Product[] = [
     description:
       "The AC50P is BLUETTI's small-but-capable camping station: 504Wh of LiFePO4 storage, a 700W pure sine wave inverter and 200W of solar input. Turbo mode refills it from a wall outlet in about 80 minutes, and BLUETTI's Power Lifting mode lets it drive resistive loads up to 1,200W while the actual operating power stays at 700W.",
     art: "station-small",
+    image: "/images/products/bluetti-ac50p.jpg",
     specs: {
       capacityWh: 504,
       outputW: 700,
