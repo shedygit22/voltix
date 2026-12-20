@@ -902,6 +902,8 @@ export const guides: Article[] = [
     readingMinutes: 6,
     author: "Voltix Editorial Team",
     art: "station-small",
+    image: "/images/products/ecoflow-river-2.jpg",
+    imageAlt: "Illustrative photo of a compact portable power station",
     featured: false,
     relatedSlugs: ["what-does-1000wh-mean", "how-to-choose-a-portable-power-station"],
     faq: [
@@ -999,6 +1001,8 @@ export const guides: Article[] = [
     readingMinutes: 5,
     author: "Voltix Editorial Team",
     art: "station-large",
+    image: "/images/products/jackery-explorer-1000-v2.jpg",
+    imageAlt: "Illustrative photo of a 1kWh portable power station",
     featured: false,
     relatedSlugs: ["can-a-portable-power-station-run-a-refrigerator", "calculating-home-backup-power-needs"],
     faq: [
@@ -1085,6 +1089,8 @@ export const guides: Article[] = [
     readingMinutes: 5,
     author: "Voltix Editorial Team",
     art: "station-large",
+    image: "/images/products/bluetti-ac200l.jpg",
+    imageAlt: "Illustrative photo of a large portable power station",
     featured: false,
     relatedSlugs: ["what-does-1000wh-mean", "how-to-choose-a-portable-power-station"],
     faq: [
@@ -1167,6 +1173,8 @@ export const guides: Article[] = [
     readingMinutes: 6,
     author: "Voltix Editorial Team",
     art: "panel-foldable",
+    image: "/images/products/jackery-solarsaga-100.jpg",
+    imageAlt: "Illustrative photo of a foldable solar panel",
     featured: false,
     relatedSlugs: ["choosing-a-solar-panel-for-your-power-station", "foldable-vs-rigid-solar-panels"],
     faq: [
@@ -1255,6 +1263,8 @@ export const guides: Article[] = [
     readingMinutes: 5,
     author: "Voltix Editorial Team",
     art: "station-small",
+    image: "/images/products/anker-solix-c1000.jpg",
+    imageAlt: "Illustrative photo of a mid-size portable power station",
     featured: false,
     relatedSlugs: ["calculating-home-backup-power-needs", "how-many-watts-to-power-your-home"],
     faq: [
