@@ -40,7 +40,7 @@ export const editorial = {
  * approved affiliate URL into each product in `lib/products.ts`.
  */
 export const affiliate = {
-  enabled: false,
+  enabled: true,
   network: "AliExpress Affiliate Program",
   trackingId: null as string | null,
   disclosurePath: "/affiliate-disclosure",

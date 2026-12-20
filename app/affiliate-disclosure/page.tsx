@@ -27,10 +27,12 @@ export default function AffiliateDisclosurePage() {
 
       <h2>Where things stand right now</h2>
       <p>
-        This site is preparing to apply to the {affiliate.network}. At the time of writing, <strong>no affiliate
-        partnership is active</strong> and product listings carry no affiliate links, no prices and no offers. We do not
-        claim a partnership with AliExpress or any brand before it is approved. When links go live, this page will say
-        so and each product entry will point to the approved offer.
+        {site.name} participates in the {affiliate.network}, and some product links on this site are affiliate
+        links. When you buy through one, we may earn a commission at no additional cost to you.
+      </p>
+      <p>
+        Not every product has an approved offer yet. Entries without one show an internal details link and no price,
+        rather than a guessed link or an invented price.
       </p>
 
       <h2>What affiliate links are</h2>
